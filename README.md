@@ -45,6 +45,9 @@ To control the status of the given lamp by using two-way switches.
 
 ## A. DIRECT CONNECTION
 
+<img width="1152" height="1304" alt="image" src="https://github.com/user-attachments/assets/f0bedb04-9415-4adc-b365-6573aa05b19c" />
+
+
 ### Circuit diagram
 
 *[ <img width="1920" height="968" alt="XNOR" src="https://github.com/user-attachments/assets/71fb74e0-b361-4647-b1bb-ac406f1faa44" />]*
@@ -57,12 +60,15 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | P1 | P1 | ON |
-| 2 | P1 | P2 | ON |
-| 3 | P1 | P2 | OFF |
-| 4 | P2 | P1 | OFF |
+| 1 | OFF | OFF | ON |
+| 2 | OFF | ON | OFF |
+| 3 | ON | OFF | OFF |
+| 4 | ON | ON | ON |
 
 ## B. CROSS CONNECTION
+
+<img width="1599" height="1308" alt="image" src="https://github.com/user-attachments/assets/423943f1-a21a-4ce7-bbaf-e29faa71276e" />
+
 
 ### Circuit diagram
 
@@ -77,10 +83,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | P1 | P1 | OFF |
-| 2 | P2 | P2 | OFF |
-| 3 | P1 | P2 | ON |
-| 4 | P2 | P1 | ON |
+| 1 |  OFF| OFF | OFF |
+| 2 | OFF | ON | ON |
+| 3 | OFF | OFF | ON |
+| 4 | ON | ON | OFF |
 
 
 ## RESULT
