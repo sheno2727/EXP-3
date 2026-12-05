@@ -2,7 +2,7 @@
 
 | Name:Sheno P | | Reg. No.:*26004112* | |
 |---|---|---|---|
-| **Date:*1.12.2026* | | **Batch / Section:** | |
+| **Date:*1.12.2026* | | **Batch / Section:** |260DJ102 |
 
 ---
 
